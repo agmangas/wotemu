@@ -53,14 +53,14 @@ _ENVIRONMENT_BASE = {
 }
 
 SERVICE_BASE_GENERIC = {
-    "hostname": TEMPLATE_TASK_NAME,
+    "hostname": TEMPLATE_SERVICE_NAME,
     "labels": {Labels.WOTEMU_SERVICE.value: ""},
     "environment": {**_ENVIRONMENT_BASE}
 }
 
 SERVICE_BASE_GATEWAY = {
     "cap_add": ["ALL"],
-    "hostname": TEMPLATE_TASK_NAME,
+    "hostname": TEMPLATE_SERVICE_NAME,
     "volumes": [VOL_DOCKER_SOCK],
     "labels": {Labels.WOTEMU_GATEWAY.value: ""},
     "environment": {**_ENVIRONMENT_BASE}
@@ -68,7 +68,7 @@ SERVICE_BASE_GATEWAY = {
 
 SERVICE_BASE_BROKER = {
     "cap_add": ["ALL"],
-    "hostname": TEMPLATE_TASK_NAME,
+    "hostname": TEMPLATE_SERVICE_NAME,
     "volumes": [VOL_DOCKER_SOCK],
     "labels": {Labels.WOTEMU_BROKER.value: ""},
     "environment": {**_ENVIRONMENT_BASE}
@@ -76,7 +76,7 @@ SERVICE_BASE_BROKER = {
 
 SERVICE_BASE_NODE = {
     "cap_add": ["ALL"],
-    "hostname": TEMPLATE_TASK_NAME,
+    "hostname": TEMPLATE_SERVICE_NAME,
     "volumes": [VOL_DOCKER_SOCK],
     "labels": {Labels.WOTEMU_NODE.value: ""},
     "environment": {**_ENVIRONMENT_BASE}
